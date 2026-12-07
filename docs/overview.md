@@ -98,9 +98,9 @@ People could also ask it directly. Everyone had Claude connected to GitHub, with
 
 ```mermaid
 flowchart TD
-    Canon["Canonical truth (GitHub)"]
     State["Structured state"]
     Signals["Unstructured signals"]
+    Canon["Canonical truth (GitHub)"]
     Identity["Identity resolution"]
     Scoring["Triggers and scoring"]
     Context["Context assembly"]
@@ -110,11 +110,11 @@ flowchart TD
     CX["CX"]
     Person["A person edits and sends"]
     Feedback["Feedback: Useful or Inaccurate"]
-    Canon --> Identity
     State --> Identity
     Signals --> Identity
     Identity --> Scoring
     Scoring --> Context
+    Canon --> Context
     Context --> Model
     Model --> Sales
     Model --> Marketing
